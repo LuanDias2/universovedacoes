@@ -1,0 +1,6 @@
+includes/conexao.php
+
+uploads/
+
+.DS_Store
+Thumbs.db
